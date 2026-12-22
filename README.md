@@ -1,6 +1,6 @@
 # Istio: managed Gateway `status.addresses` reports another cluster's LoadBalancer address
 
-Reproducer for istio/istio#ISSUE (fix: istio/istio#PR).
+Reproducer for [istio/istio#63532](https://github.com/istio/istio/issues/63532).
 
 In a multicluster mesh with remote secrets (multi-primary), a managed Gateway API `Gateway` created in cluster B
 reports **cluster A's** LoadBalancer address in `status.addresses` while B's own LoadBalancer is still pending,
